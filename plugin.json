@@ -1,0 +1,17 @@
+{
+  "name": "hr-okr-kpi-performance-review",
+  "displayName": "Triển khai đánh giá hiệu suất KPI/OKR nhân sự định kỳ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-okr-kpi-performance-review",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triển khai đánh giá hiệu suất KPI/OKR nhân sự định kỳ - Thiết kế quy trình và bộ công cụ đánh giá hiệu suất nhân sự định kỳ theo KPI hoặc OKR | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-okr-kpi-performance-review cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-okr-kpi-performance-review"
+  ]
+}
